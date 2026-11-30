@@ -1,7 +1,29 @@
- on:
-  push:
-    branches:
-      - main
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300" role="img" aria-label="Cybersecurity shield connected to network and machine learning nodes">
+  <rect width="420" height="300" rx="16" fill="#07111e"/>
+  <g stroke="#0e2439" stroke-width="1">
+    <path d="M0 50H420M0 100H420M0 150H420M0 200H420M0 250H420M70 0V300M140 0V300M210 0V300M280 0V300M350 0V300"/>
+  </g>
+  <g stroke="#06b6d4" stroke-width="1.5" opacity="0.55">
+    <path d="M56 85L132 105M56 85L132 150M56 150L128 145M56 150L132 105M56 215L132 195M56 215L128 150"/>
+    <path d="M364 85L288 105M364 85L288 150M364 150L292 145M364 150L288 105M364 215L288 195M364 215L292 150"/>
+  </g>
+  <path d="M210 40L294 74V150C294 202 258 238 210 256C162 238 126 202 126 150V74Z" fill="#0c2d48" stroke="#06b6d4" stroke-width="3"/>
+  <path d="M210 60L276 88V150C276 190 248 219 210 236C172 219 144 190 144 150V88Z" fill="#092238" opacity="0.9"/>
+  <rect x="184" y="136" width="52" height="42" rx="8" fill="#06b6d4" opacity="0.2" stroke="#38bdf8" stroke-width="2.5"/>
+  <path d="M194 136V122C194 111 201 104 210 104C219 104 226 111 226 122V136" fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="210" cy="154" r="5" fill="#10b981"/>
+  <path d="M210 159V168" stroke="#10b981" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#06b6d4">
+    <circle cx="56" cy="85" r="8.5"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="56" cy="150" r="8.5"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="56" cy="215" r="8.5"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="364" cy="85" r="8.5"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.3s" repeatCount="indefinite"/></circle>
+    <circle cx="364" cy="150" r="8.5"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.9s" repeatCount="indefinite"/></circle>
+    <circle cx="364" cy="215" r="8.5"><animate attributeName="opacity" values="0.35;1;0.35" dur="2.4s" begin="0.5s" repeatCount="indefinite"/></circle>
+  </g>
+  <g fill="#10b981">
+    <circle cx="132" cy="105" r="5"/><circle cx="132" cy="150" r="5"/><circle cx="132" cy="195" r="5"/>
+    <circle cx="288" cy="105" r="5"/><circle cx="288" cy="150" r="5"/><circle cx="288" cy="195" r="5"/>
+  </g>
+  <text x="210" y="284" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" fill="#38bdf8">$ net --secure --ml --research</text>
+</svg>
